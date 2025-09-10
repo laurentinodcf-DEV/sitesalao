@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head lang="pt-br">
+
+	<meta charset="utf-8"/>
+	<title>MENU ESTILO</title>
+  <link rel="stylesheet" type="text/css" href="assets/css/estilo.css">  
+   
+
+</head>
+  <body>
+      <!-- Background Video -->
+     <video id="bgVideo" autoplay muted class="video-bg">
+        <source src="assets/videos/video-body.mp4" type="video/mp4" />
+            Seu navegador não suporta vídeo HTML5.
+     </video>
+
+     <!-- Overlay para fade -->
+     <div id="videoFade" class="video-fade"></div>
+
+      <!----- CONTAINER GERAL DA PAGINA -------------------------->
+      <div id="container-page">
+
+          <!----- MENU DE NAVEGAÇÃO -------------------------->
+          <nav class="nav-menu-principal"> 
+            <ul class="ul-menu-principal">
+                <li class="li-menu-principal"><span class="menu-principal">Home</span>
+                    <ul class="submenu">
+                        <li class="submenu-item">Um</li>
+                        <li class="submenu-item">Dois</li>
+                        <li class="submenu-item">Três</li>
+                    </ul>
+                </li>
+                <li class="li-menu-principal"><span class="menu-principal">Serviços</span>
+                    <ul class="submenu">
+                        <li class="submenu-item">Um</li>
+                        <li class="submenu-item">Dois</li>
+                        <li class="submenu-item">Três</li>
+                    </ul>
+                </li>
+                <li class="li-menu-principal"><span class="menu-principal">Produtos</span>
+                    <ul class="submenu">
+                        <li class="submenu-item">Um</li>
+                        <li class="submenu-item">Dois</li>
+                        <li class="submenu-item">Três</li>
+                    </ul>
+                </li>
+                <li class="li-menu-principal"><span class="menu-principal">Resultados</span>
+                    <ul class="submenu">
+                        <li class="submenu-item">Videos</li>
+                        <li class="submenu-item">Fotos</li>
+                        <li class="submenu-item">Comentários</li>
+                    </ul>
+                </li>
+                <li class="li-menu-principal"><span class="menu-principal">Sobre</span>
+                    <ul class="submenu">
+                        <li class="submenu-item" id="openModal">Contato</li>
+                        <li class="submenu-item" id="openMapModal">Endereço</li>
+                        <li class="submenu-item">Profissional</li>
+                        <li class="submenu-item">Formação</li>
+                    </ul>
+                </li>
+                <li class="li-menu-principal"><span class="menu-principal">Produtos</span>
+                    <ul class="submenu">
+                        <li class="submenu-item">Um</li>
+                        <li class="submenu-item">Dois</li>
+                    </ul>
+                </li>
+            </ul>
+          </nav>
+
+        <!-- Modal -->
+        <div id="modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Contatos:</h2>
+                    <span class="close-btn" id="closeContactModal">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <p><strong>WhatsApp:</strong> 
+                        <img src="assets/img/whats-logo.png" class="whats-logo" alt="WhatsApp">
+                        <span class="title-contact">(31) 99189-2974</span>
+                    </p>
+                    <p><strong>Instagram:</strong> 
+                        <img src="assets/img/instagram_logo.png" class="instagram-logo" alt="Instagram">
+                        <span class="title-contact">
+                        <a href="https://www.instagram.com/_queniasalome?igsh=cTZmNjVjaTVnM25i" style="text-decoration: none;"  target="_blank" rel="noopener noreferrer">
+                          @_queniasalome
+                        </a>
+                        </span>
+                    </p>
+                    <p><strong>Email:</strong> 
+                        <img src="assets/img/email-logo.png" class="email-logo" alt="Email">
+                        <span class="title-contact">exemplo@email.com</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div id="mapModal" class="mapModal" style="display: none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Local:</h2>
+                    <span class="close-btn" id="closeMapModal">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <img id="modalImage" src="assets/img/frente.jpg" alt="Descrição da imagem" style="max-width: 100%; height: auto;">
+                    <p><strong>Endereço:</strong> Av. Professor Lucas Machado - N° 410 - Santa Luzia - MG</p>
+                </div>
+            </div>
+        </div>
+
+        <script src="assets/js/script.js"></script>
+
+
+          <!----- IMAGEM DO MENU DE NAVEGAÇÃO -------------------------->
+
+
+          <!----- CONTAINER DA LOGOMARCA -------------------------->
+           <div id="container-logo">
+           	<img src="assets/img/logosomente.png" id="logo-menu"> <!-- imagem logo -->
+           </div>
+      
+      </div>
+
+
+
+  </body>
+</html>
